@@ -98,7 +98,7 @@
         "Environment",
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-24T05:38:09.789Z",
+      "verifiedAt": "2026-12-01T07:58:26.068Z",
       "firstSeen": "2026-10-12T19:27:13.143Z",
       "lastSeen": "2026-11-01T00:30:11.066Z",
       "isNew": true
@@ -397,7 +397,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-17T14:59:40.886Z",
-      "lastSeen": "2026-11-30T17:33:57.242Z",
+      "lastSeen": "2026-12-01T07:58:26.068Z",
       "isNew": true
     },
     "108-6afbf998ae94d24e68c72bcc": {
@@ -412,7 +412,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-11-17T14:59:40.886Z",
-      "lastSeen": "2026-11-30T17:33:57.242Z",
+      "lastSeen": "2026-12-01T07:58:26.068Z",
       "isNew": true
     },
     "108-6afd0b10ae94d24e68f7b6f0": {
@@ -443,7 +443,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-11-23T09:54:27.292Z",
-      "lastSeen": "2026-11-30T17:33:57.242Z",
+      "lastSeen": "2026-12-01T07:58:26.068Z",
       "isNew": true
     },
     "108-6b0537afae94d24e6865d9f7": {
@@ -459,7 +459,22 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-11-30T17:33:57.242Z",
+      "lastSeen": "2026-12-01T07:58:26.068Z",
+      "isNew": true
+    },
+    "108-6b0d36dec7c2821782088a22": {
+      "id": "108-6b0d36dec7c2821782088a22",
+      "source": "108.jobs",
+      "title": "RFP of Biodiversity Baseline Assessment of Nongkhamsene Wetland",
+      "org": "",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b0d36dec7c2821782088a22",
+      "closingDate": "2026-12-11T16:59:59.999Z",
+      "categories": [
+        "Environment"
+      ],
+      "firstSeen": "2026-12-01T07:58:26.068Z",
+      "lastSeen": "2026-12-01T07:58:26.068Z",
       "isNew": true
     }
   },
