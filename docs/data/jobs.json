@@ -137,36 +137,6 @@
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
     },
-    "108-6af2cb751fad6ad344111994": {
-      "id": "108-6af2cb751fad6ad344111994",
-      "source": "108.jobs",
-      "title": "Environmental Officer",
-      "org": "Xekong 4 Power Company Limited ",
-      "location": "Vientiane Capital, Sekong",
-      "url": "https://108.jobs/job_detail/6af2cb751fad6ad344111994",
-      "closingDate": "2026-11-25T16:59:59.000Z",
-      "categories": [
-        "Environment"
-      ],
-      "firstSeen": "2026-11-10T13:51:15.472Z",
-      "lastSeen": "2026-11-25T10:35:50.671Z",
-      "isNew": true
-    },
-    "108-6af2951a2a8336c8e4a70745": {
-      "id": "108-6af2951a2a8336c8e4a70745",
-      "source": "108.jobs",
-      "title": "Consultant for the Review, Editing and Proof-Reading of the Ministerial Agreement on Landfill and Landfill Management Guideline",
-      "org": "Borda laos project office",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6af2951a2a8336c8e4a70745",
-      "closingDate": "2026-11-25T16:59:59.000Z",
-      "categories": [
-        "Consultant / NGO"
-      ],
-      "firstSeen": "2026-11-10T13:51:15.472Z",
-      "lastSeen": "2026-11-25T10:35:50.671Z",
-      "isNew": true
-    },
     "web-aHR0cHM6Ly9yZWxvbW90ZS5j": {
       "id": "web-aHR0cHM6Ly9yZWxvbW90ZS5j",
       "source": "relomote.com",
@@ -196,7 +166,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-25T22:50:42.733Z",
+      "verifiedAt": "2026-12-03T12:06:26.617Z",
       "firstSeen": "2026-11-11T17:30:19.037Z",
       "lastSeen": "2026-11-12T22:55:14.820Z",
       "isNew": true
@@ -213,7 +183,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-25T22:50:42.733Z",
+      "verifiedAt": "2026-12-03T12:06:26.617Z",
       "firstSeen": "2026-11-11T17:30:19.037Z",
       "lastSeen": "2026-11-11T17:30:19.037Z",
       "isNew": true
@@ -230,7 +200,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-11-26T10:07:21.731Z",
+      "verifiedAt": "2026-12-03T12:06:26.617Z",
       "firstSeen": "2026-11-11T23:45:31.842Z",
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
@@ -247,7 +217,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-11-26T10:07:21.731Z",
+      "verifiedAt": "2026-12-03T12:06:26.617Z",
       "firstSeen": "2026-11-11T23:45:31.842Z",
       "lastSeen": "2026-11-14T08:11:50.560Z",
       "isNew": true
@@ -413,7 +383,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-11-23T09:54:27.292Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
+      "lastSeen": "2026-12-03T12:06:26.617Z",
       "isNew": true
     },
     "108-6b0537afae94d24e6865d9f7": {
@@ -429,7 +399,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
+      "lastSeen": "2026-12-03T12:06:26.617Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -444,7 +414,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-01T07:58:26.068Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
+      "lastSeen": "2026-12-03T12:06:26.617Z",
       "isNew": true
     },
     "108-6b0ea96449de3d763221f34c": {
@@ -459,7 +429,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
+      "lastSeen": "2026-12-03T12:06:26.617Z",
       "isNew": true
     }
   },
