@@ -29,7 +29,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-27T10:12:54.464Z",
+      "verifiedAt": "2026-12-04T18:29:17.272Z",
       "firstSeen": "2026-09-02T20:11:20.105Z",
       "lastSeen": "2026-11-15T08:31:02.073Z",
       "isNew": true
@@ -46,7 +46,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-27T10:12:54.464Z",
+      "verifiedAt": "2026-12-04T18:29:17.272Z",
       "firstSeen": "2026-09-09T23:35:26.965Z",
       "lastSeen": "2026-10-21T06:40:59.802Z",
       "isNew": true
@@ -63,7 +63,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-27T10:12:54.464Z",
+      "verifiedAt": "2026-12-04T18:29:17.272Z",
       "firstSeen": "2026-10-01T00:52:42.557Z",
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
@@ -222,54 +222,6 @@
       "lastSeen": "2026-11-14T08:11:50.560Z",
       "isNew": true
     },
-    "108-6af521933c30f19cf9e3c07b": {
-      "id": "108-6af521933c30f19cf9e3c07b",
-      "source": "108.jobs",
-      "title": "Programme Policy Officer (Livelihood and Technical Training Specialist)_SC8 based at the Ministry of Agriculture and Environment",
-      "org": "The United Nations World Food Programme",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6af521933c30f19cf9e3c07b",
-      "closingDate": "2026-11-27T16:59:59.000Z",
-      "categories": [
-        "Environment",
-        "Social / Safeguards",
-        "Agriculture"
-      ],
-      "firstSeen": "2026-11-12T08:54:28.741Z",
-      "lastSeen": "2026-11-27T10:12:54.464Z",
-      "isNew": true
-    },
-    "108-6af524a2ec5a34a1abc62dea": {
-      "id": "108-6af524a2ec5a34a1abc62dea",
-      "source": "108.jobs",
-      "title": "Programme Policy Officer (Poverty Graduation Technical Specialist / Team Leader), SC9 based at the Ministry of Agriculture and Environment",
-      "org": "The United Nations World Food Programme",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6af524a2ec5a34a1abc62dea",
-      "closingDate": "2026-11-27T16:59:59.000Z",
-      "categories": [
-        "Environment",
-        "Agriculture"
-      ],
-      "firstSeen": "2026-11-12T08:54:28.741Z",
-      "lastSeen": "2026-11-27T10:12:54.464Z",
-      "isNew": true
-    },
-    "108-6af55ac291ddb0a532bfcdaa": {
-      "id": "108-6af55ac291ddb0a532bfcdaa",
-      "source": "108.jobs",
-      "title": "Gender Equality, Disability and Social Inclusion (GEDSI) Specialist",
-      "org": "World Vision International – Laos",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6af55ac291ddb0a532bfcdaa",
-      "closingDate": "2026-11-27T16:59:59.000Z",
-      "categories": [
-        "Social / Safeguards"
-      ],
-      "firstSeen": "2026-11-12T08:54:28.741Z",
-      "lastSeen": "2026-11-27T10:12:54.464Z",
-      "isNew": true
-    },
     "web-aHR0cHM6Ly91bmF0bGFzLm9y": {
       "id": "web-aHR0cHM6Ly91bmF0bGFzLm9y",
       "source": "unatlas.org",
@@ -355,21 +307,6 @@
       "lastSeen": "2026-12-02T07:20:11.058Z",
       "isNew": true
     },
-    "108-6afd0b10ae94d24e68f7b6f0": {
-      "id": "108-6afd0b10ae94d24e68f7b6f0",
-      "source": "108.jobs",
-      "title": "Consultancy services of  Develop a Climate and Health Messaging Guide",
-      "org": "",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6afd0b10ae94d24e68f7b6f0",
-      "closingDate": "2026-11-27T16:59:59.999Z",
-      "categories": [
-        "Environment"
-      ],
-      "firstSeen": "2026-11-18T09:20:52.956Z",
-      "lastSeen": "2026-11-27T10:12:54.464Z",
-      "isNew": true
-    },
     "108-6b03f6ebae94d24e682ac757": {
       "id": "108-6b03f6ebae94d24e682ac757",
       "source": "108.jobs",
@@ -399,7 +336,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-04T08:25:27.961Z",
+      "lastSeen": "2026-12-04T18:29:17.272Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -414,7 +351,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-01T07:58:26.068Z",
-      "lastSeen": "2026-12-04T08:25:27.961Z",
+      "lastSeen": "2026-12-04T18:29:17.272Z",
       "isNew": true
     },
     "108-6b0ea96449de3d763221f34c": {
@@ -424,12 +361,27 @@
       "org": "HELVETAS Laos",
       "location": "Vientiane Capital",
       "url": "https://108.jobs/job_detail/6b0ea96449de3d763221f34c",
-      "closingDate": "2026-12-14T16:59:59.999Z",
+      "closingDate": "2026-12-14T16:59:59.000Z",
       "categories": [
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-04T08:25:27.961Z",
+      "lastSeen": "2026-12-04T18:29:17.272Z",
+      "isNew": true
+    },
+    "108-6b127ce8962d82f6b899f360": {
+      "id": "108-6b127ce8962d82f6b899f360",
+      "source": "108.jobs",
+      "title": "National Technical Assistant - Green Climate Fund Readiness Project",
+      "org": "Food and Agriculture Organization of the United Nations",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b127ce8962d82f6b899f360",
+      "closingDate": "2026-12-19T16:59:59.000Z",
+      "categories": [
+        "Environment"
+      ],
+      "firstSeen": "2026-12-04T18:29:17.272Z",
+      "lastSeen": "2026-12-04T18:29:17.272Z",
       "isNew": true
     }
   },
