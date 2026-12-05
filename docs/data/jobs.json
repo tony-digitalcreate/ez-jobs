@@ -110,12 +110,12 @@
       "org": "devnetjobs.org",
       "location": "Laos",
       "url": "https://www.devnetjobs.org/JobDescription.aspx?Job_Id=294285",
-      "closingDate": "2026-12-31T00:00:00.000Z",
+      "closingDate": "2026-12-22T00:00:00.000Z",
       "snippet": "Local Sustainability Advisor Consultant at Asian Disaster Preparedness Center (ADPC) in Lao Peoples Democratic Republic. Apply by: 11-Nov-2025. View job details and application information on DevNetJobs.",
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-27T22:23:42.182Z",
+      "verifiedAt": "2026-12-05T03:10:58.233Z",
       "firstSeen": "2026-10-16T14:22:06.310Z",
       "lastSeen": "2026-10-21T14:43:29.650Z",
       "isNew": true
@@ -234,7 +234,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-11-27T22:23:42.182Z",
+      "verifiedAt": "2026-12-05T03:10:58.233Z",
       "firstSeen": "2026-11-13T17:24:19.825Z",
       "lastSeen": "2026-11-13T22:57:27.064Z",
       "isNew": true
@@ -336,7 +336,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-04T18:29:17.272Z",
+      "lastSeen": "2026-12-05T03:10:58.233Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -351,7 +351,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-01T07:58:26.068Z",
-      "lastSeen": "2026-12-04T18:29:17.272Z",
+      "lastSeen": "2026-12-05T03:10:58.233Z",
       "isNew": true
     },
     "108-6b0ea96449de3d763221f34c": {
@@ -366,7 +366,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-04T18:29:17.272Z",
+      "lastSeen": "2026-12-05T03:10:58.233Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -381,12 +381,11 @@
         "Environment"
       ],
       "firstSeen": "2026-12-04T18:29:17.272Z",
-      "lastSeen": "2026-12-04T18:29:17.272Z",
+      "lastSeen": "2026-12-05T03:10:58.233Z",
       "isNew": true
     }
   },
   "stale": {
-    "web-aHR0cHM6Ly91bnRhbGVudC5v": "2026-10-06T01:57:26.002Z",
     "web-aHR0cHM6Ly9mbGV4am9ic3Bh": "2026-10-20T20:56:49.895Z",
     "web-aHR0cHM6Ly9jYW1wdXNsaWZl": "2026-10-21T06:40:59.802Z",
     "web-aHR0cHM6Ly91bnZhY2FuY2ll": "2026-11-05T08:38:27.266Z",
