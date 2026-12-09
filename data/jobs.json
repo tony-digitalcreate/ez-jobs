@@ -149,7 +149,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-12-02T07:20:11.058Z",
+      "verifiedAt": "2026-12-09T19:31:24.404Z",
       "firstSeen": "2026-11-10T20:38:06.200Z",
       "lastSeen": "2026-11-10T20:38:06.200Z",
       "isNew": true
@@ -276,37 +276,6 @@
       "lastSeen": "2026-11-15T16:40:18.610Z",
       "isNew": true
     },
-    "108-6afbfa96ae94d24e68c760eb": {
-      "id": "108-6afbfa96ae94d24e68c760eb",
-      "source": "108.jobs",
-      "title": "GEDSI and Environmental & Social Safeguards Officer",
-      "org": "Save the Children International",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6afbfa96ae94d24e68c760eb",
-      "closingDate": "2026-12-02T16:59:59.000Z",
-      "categories": [
-        "Environment",
-        "Social / Safeguards"
-      ],
-      "firstSeen": "2026-11-17T14:59:40.886Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
-      "isNew": true
-    },
-    "108-6afbf998ae94d24e68c72bcc": {
-      "id": "108-6afbf998ae94d24e68c72bcc",
-      "source": "108.jobs",
-      "title": "MEAL Coordinator",
-      "org": "Save the Children International",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6afbf998ae94d24e68c72bcc",
-      "closingDate": "2026-12-02T16:59:59.000Z",
-      "categories": [
-        "MEAL / M&E"
-      ],
-      "firstSeen": "2026-11-17T14:59:40.886Z",
-      "lastSeen": "2026-12-02T07:20:11.058Z",
-      "isNew": true
-    },
     "108-6b03f6ebae94d24e682ac757": {
       "id": "108-6b03f6ebae94d24e682ac757",
       "source": "108.jobs",
@@ -336,7 +305,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-09T02:57:23.974Z",
+      "lastSeen": "2026-12-09T19:31:24.404Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -351,7 +320,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-01T07:58:26.068Z",
-      "lastSeen": "2026-12-08T17:18:14.116Z",
+      "lastSeen": "2026-12-09T19:31:24.404Z",
       "isNew": true
     },
     "108-6b0ea96449de3d763221f34c": {
@@ -366,7 +335,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-09T02:57:23.974Z",
+      "lastSeen": "2026-12-09T19:31:24.404Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -381,7 +350,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-04T18:29:17.272Z",
-      "lastSeen": "2026-12-09T02:57:23.974Z",
+      "lastSeen": "2026-12-09T19:31:24.404Z",
       "isNew": true
     }
   },
