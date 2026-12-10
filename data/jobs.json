@@ -305,7 +305,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-09T19:31:24.404Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -320,7 +320,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-01T07:58:26.068Z",
-      "lastSeen": "2026-12-09T19:31:24.404Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
       "isNew": true
     },
     "108-6b0ea96449de3d763221f34c": {
@@ -335,7 +335,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-09T19:31:24.404Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -350,7 +350,52 @@
         "Environment"
       ],
       "firstSeen": "2026-12-04T18:29:17.272Z",
-      "lastSeen": "2026-12-09T19:31:24.404Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "isNew": true
+    },
+    "108-6b1a036e29aefde3a0513bf4": {
+      "id": "108-6b1a036e29aefde3a0513bf4",
+      "source": "108.jobs",
+      "title": "Environmental & Social Interns",
+      "org": "ESL Company Limited (ESL)",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b1a036e29aefde3a0513bf4",
+      "closingDate": "2026-12-25T16:59:59.000Z",
+      "categories": [
+        "Environment"
+      ],
+      "firstSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "isNew": true
+    },
+    "108-6b1a035829aefde3a0512d85": {
+      "id": "108-6b1a035829aefde3a0512d85",
+      "source": "108.jobs",
+      "title": "Junior Environmental & Social Technical Officer",
+      "org": "ESL Company Limited (ESL)",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b1a035829aefde3a0512d85",
+      "closingDate": "2026-12-25T16:59:59.000Z",
+      "categories": [
+        "Environment"
+      ],
+      "firstSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "isNew": true
+    },
+    "108-6b1a12b129aefde3a0567d6f": {
+      "id": "108-6b1a12b129aefde3a0567d6f",
+      "source": "108.jobs",
+      "title": "Water Supply Design Engineer Consultant",
+      "org": "SNV Laos",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b1a12b129aefde3a0567d6f",
+      "closingDate": "2026-12-21T16:59:59.000Z",
+      "categories": [
+        "Consultant / NGO"
+      ],
+      "firstSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-10T10:01:43.893Z",
       "isNew": true
     }
   },
