@@ -166,7 +166,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-12-03T12:06:26.617Z",
+      "verifiedAt": "2026-12-11T06:50:32.801Z",
       "firstSeen": "2026-11-11T17:30:19.037Z",
       "lastSeen": "2026-11-12T22:55:14.820Z",
       "isNew": true
@@ -183,7 +183,7 @@
       "categories": [
         "Consultant / NGO"
       ],
-      "verifiedAt": "2026-12-03T12:06:26.617Z",
+      "verifiedAt": "2026-12-11T06:50:32.801Z",
       "firstSeen": "2026-11-11T17:30:19.037Z",
       "lastSeen": "2026-11-11T17:30:19.037Z",
       "isNew": true
@@ -200,7 +200,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-12-03T12:06:26.617Z",
+      "verifiedAt": "2026-12-11T06:50:32.801Z",
       "firstSeen": "2026-11-11T23:45:31.842Z",
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
@@ -217,7 +217,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-12-03T12:06:26.617Z",
+      "verifiedAt": "2026-12-11T06:50:32.801Z",
       "firstSeen": "2026-11-11T23:45:31.842Z",
       "lastSeen": "2026-11-14T08:11:50.560Z",
       "isNew": true
@@ -305,7 +305,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -335,7 +335,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-02T07:20:11.058Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     },
     "108-6b127ce8962d82f6b899f360": {
@@ -350,7 +350,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-04T18:29:17.272Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     },
     "108-6b1a036e29aefde3a0513bf4": {
@@ -365,7 +365,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     },
     "108-6b1a035829aefde3a0512d85": {
@@ -380,7 +380,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     },
     "108-6b1a12b129aefde3a0567d6f": {
@@ -395,7 +395,22 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-10T10:01:43.893Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
+      "isNew": true
+    },
+    "108-6b1a7b1229aefde3a0784fb5": {
+      "id": "108-6b1a7b1229aefde3a0784fb5",
+      "source": "108.jobs",
+      "title": "National Consultant - Feasibility Assessment",
+      "org": "United Nations Development Programme Lao PDR",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b1a7b1229aefde3a0784fb5",
+      "closingDate": "2026-12-25T16:59:59.999Z",
+      "categories": [
+        "Consultant / NGO"
+      ],
+      "firstSeen": "2026-12-11T06:50:32.801Z",
+      "lastSeen": "2026-12-11T06:50:32.801Z",
       "isNew": true
     }
   },
