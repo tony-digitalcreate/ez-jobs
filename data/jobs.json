@@ -80,7 +80,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-12-07T17:41:33.177Z",
+      "verifiedAt": "2026-12-15T13:30:49.185Z",
       "firstSeen": "2026-10-11T15:59:31.658Z",
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
@@ -289,7 +289,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b0d36dec7c2821782088a22": {
@@ -334,7 +334,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-04T18:29:17.272Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b1a036e29aefde3a0513bf4": {
@@ -349,7 +349,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b1a035829aefde3a0512d85": {
@@ -364,7 +364,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b1a12b129aefde3a0567d6f": {
@@ -379,7 +379,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-10T10:01:43.893Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b1a7b1229aefde3a0784fb5": {
@@ -394,7 +394,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-11T06:50:32.801Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     },
     "108-6b1f612e29aefde3a02457e8": {
@@ -409,7 +409,22 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-14T16:27:59.793Z",
-      "lastSeen": "2026-12-14T16:27:59.793Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
+      "isNew": true
+    },
+    "108-6b20dc6472defa6cf7c4704e": {
+      "id": "108-6b20dc6472defa6cf7c4704e",
+      "source": "108.jobs",
+      "title": "National Consultant to support Multi-stakeholder coordination, resource mobilization and partners engagement",
+      "org": "United Nations Development Programme Lao PDR",
+      "location": "Vientiane Capital",
+      "url": "https://108.jobs/job_detail/6b20dc6472defa6cf7c4704e",
+      "closingDate": "2026-12-30T16:59:59.000Z",
+      "categories": [
+        "Consultant / NGO"
+      ],
+      "firstSeen": "2026-12-15T13:30:49.185Z",
+      "lastSeen": "2026-12-15T13:30:49.185Z",
       "isNew": true
     }
   },
