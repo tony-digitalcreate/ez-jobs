@@ -63,7 +63,7 @@
       "categories": [
         "Environment"
       ],
-      "verifiedAt": "2026-12-22T20:04:04.987Z",
+      "verifiedAt": "2026-12-29T22:54:01.011Z",
       "firstSeen": "2026-10-11T15:59:31.658Z",
       "lastSeen": "2026-11-15T22:09:54.105Z",
       "isNew": true
@@ -242,22 +242,6 @@
       "lastSeen": "2026-11-15T16:40:18.610Z",
       "isNew": true
     },
-    "108-6b0537afae94d24e6865d9f7": {
-      "id": "108-6b0537afae94d24e6865d9f7",
-      "source": "108.jobs",
-      "title": "Environmental and Social Safeguards and Gender Officer",
-      "org": "Mekong River Commission (MRC)",
-      "location": "Vientiane Capital",
-      "url": "https://108.jobs/job_detail/6b0537afae94d24e6865d9f7",
-      "closingDate": "2026-12-22T16:59:59.000Z",
-      "categories": [
-        "Environment",
-        "Social / Safeguards"
-      ],
-      "firstSeen": "2026-11-24T16:34:36.213Z",
-      "lastSeen": "2026-12-22T13:03:01.201Z",
-      "isNew": true
-    },
     "108-6b1a036e29aefde3a0513bf4": {
       "id": "108-6b1a036e29aefde3a0513bf4",
       "source": "108.jobs",
@@ -330,7 +314,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-15T13:30:49.185Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b21eeda4b479838ffa44f6a": {
@@ -345,7 +329,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-16T06:49:18.587Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b2244dd367327d7c6ff10ab": {
@@ -360,7 +344,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-12-16T19:42:07.237Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b234400e1582401e49e48e0": {
@@ -375,7 +359,7 @@
         "Environment"
       ],
       "firstSeen": "2026-12-17T07:56:59.864Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b24ab400c1aef48ddf79ec1": {
@@ -390,7 +374,7 @@
         "Social / Safeguards"
       ],
       "firstSeen": "2026-12-18T07:25:36.547Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b24ebf6b3ca20a7a19cccbc": {
@@ -405,7 +389,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-12-18T15:58:13.211Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b24edc9b3ca20a7a19d67de": {
@@ -420,7 +404,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-12-18T15:58:13.211Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b23876ce1582401e4b2f667": {
@@ -450,7 +434,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-12-23T07:57:48.817Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b2c8bb2b3ca20a7a1b7d6ef": {
@@ -465,7 +449,7 @@
         "Consultant / NGO"
       ],
       "firstSeen": "2026-12-24T07:57:50.748Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     },
     "108-6b2dde0cb3ca20a7a1ee913e": {
@@ -480,7 +464,7 @@
         "MEAL / M&E"
       ],
       "firstSeen": "2026-12-25T08:14:46.165Z",
-      "lastSeen": "2026-12-29T14:04:30.673Z",
+      "lastSeen": "2026-12-29T22:54:01.011Z",
       "isNew": true
     }
   },
